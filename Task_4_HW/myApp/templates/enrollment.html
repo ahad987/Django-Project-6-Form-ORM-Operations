@@ -1,0 +1,31 @@
+{% extends "master/base.html" %}
+
+{% block body %}
+    <h1>Enrollment List</h1>
+
+    <table>
+        <tr>
+            <th>SL</th>
+            <th>DB-ID</th>
+            <th>Student Name</th>
+            <th>Course Name</th>
+            <th>Status</th>
+        </tr>
+
+        
+        {% for a in enData %}
+
+        <tr>
+            <td>{{ forloop.counter }}</td>
+            <td>{{ a.id }}</td>
+            <td>{{ a.student_name }}</td>
+            <td>{{ a.course_title }}</td>
+            <td>{{ a.status }}</td>
+        </tr>
+            
+        {% endfor %}
+            
+        
+    </table>
+
+{% endblock body %}

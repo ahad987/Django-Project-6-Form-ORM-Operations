@@ -1,0 +1,21 @@
+{% extends "master/base.html" %}
+
+{% block body %}
+    <h1>Add New Enrollment:</h1>
+
+    <form action="" method="POST">
+        {% csrf_token %}
+
+        <label for="fname">Student Name</label>
+        <input type="text" id="fname" name="s_name" placeholder="Student Name.." required>
+
+        <label for="email">Course Title</label>
+        <input type="text" id="email" name="c_title" placeholder="Course Title.." required>
+
+        <label for="phone">Status</label>
+        <input type="text" id="phon" name="e_status" placeholder="Status.." required>        
+  
+        <input type="submit" value="Add New Course">
+    </form>
+
+{% endblock body %}

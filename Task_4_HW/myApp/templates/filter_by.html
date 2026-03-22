@@ -1,0 +1,87 @@
+{% extends "master/base.html" %}
+
+{% block body %}
+
+    <h1>Filter Student List</h1>
+    <table>
+        <tr>
+            <th>SL</th>
+            <th>DB-ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Address</th>
+        </tr>
+        
+        {% for a in f_stData %}
+
+        <tr>
+            <td>{{ forloop.counter }}</td>
+            <td>{{ a.id }}</td>
+            <td>{{ a.name }}</td>
+            <td>{{ a.email }}</td>
+            <td>{{ a.phone }}</td>
+            <td>{{ a.address }}</td>
+        </tr>
+            
+        {% endfor %}
+        
+    </table>
+
+    <h1>Filter by Course Fee</h1>
+
+    <table>
+        <tr>
+            <th>SL</th>
+            <th>DB-ID</th>
+            <th>Title</th>
+            <th>Fee</th>
+            <th>Duration</th>
+            <th>Instructor Name</th>
+        </tr>
+
+        
+        {% for a in f_cours %}
+
+        <tr>
+            <td>{{ forloop.counter }}</td>
+            <td>{{ a.id }}</td>
+            <td>{{ a.title }}</td>
+            <td>{{ a.fee }}</td>
+            <td>{{ a.duration }}</td>
+            <td>{{ a.instructor_name }}</td>
+        </tr>
+            
+        {% endfor %}
+            
+        
+    </table>
+
+    <h1>Filter by status</h1>
+
+    <table>
+        <tr>
+            <th>SL</th>
+            <th>DB-ID</th>
+            <th>Student Name</th>
+            <th>Course Name</th>
+            <th>Status</th>
+        </tr>
+
+        
+        {% for a in status_info %}
+
+        <tr>
+            <td>{{ forloop.counter }}</td>
+            <td>{{ a.id }}</td>
+            <td>{{ a.student_name }}</td>
+            <td>{{ a.course_title }}</td>
+            <td>{{ a.status }}</td>
+        </tr>
+            
+        {% endfor %}
+            
+        
+    </table>
+
+{% endblock body %}

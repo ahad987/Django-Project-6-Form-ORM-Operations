@@ -1,0 +1,24 @@
+{% extends "master/base.html" %}
+
+{% block body %}
+    <h1>Single Student List</h1>
+    <table>
+        <tr>
+            <th>DB-ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Address</th>
+        </tr>
+
+        <tr>            
+            <td>{{ s_stData.id }}</td>
+            <td>{{ s_stData.name }}</td>
+            <td>{{ s_stData.email }}</td>
+            <td>{{ s_stData.phone }}</td>
+            <td>{{ s_stData.address }}</td>
+        </tr>
+            
+    </table>
+
+{% endblock body %}
